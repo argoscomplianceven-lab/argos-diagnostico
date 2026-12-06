@@ -138,7 +138,7 @@ button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
       <button class="btn ghost" id="print">Imprimir o guardar en PDF</button>
     </div>
 
-    <p class="legal">Diagnóstico orientativo basado en las respuestas del cliente y en criterios de Argos Compliance. No es una auditoría, no constituye una certificación de cumplimiento ni asesoría legal. La evaluación formal de riesgos corresponde a cada sujeto obligado. Argos Compliance, C.A. (en constitución) · Rafael J. Miranda Guerra, especialista en gestión contra la legitimación de capitales y el financiamiento al terrorismo (ENAHP).</p>
+    <p class="legal">Diagnóstico orientativo basado en las respuestas del cliente y en criterios de Argos Compliance. No es una auditoría, no constituye una certificación de cumplimiento ni asesoría legal. La evaluación formal de riesgos corresponde a cada sujeto obligado. Argos Compliance, C.A., RIF J-50906017-6 · Rafael J. Miranda Guerra, especialista en gestión contra la legitimación de capitales y el financiamiento al terrorismo (ENAHP).</p>
   </div>
 </div>
 
@@ -274,7 +274,7 @@ button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
     var txt = "Diagnóstico Argos · " + new Date().toLocaleDateString("es-VE") + "\nNivel de riesgo: " + last.lv + " (" + last.pct + "% de exposición)\n" +
       "Fuentes que revisa hoy: " + last.have + " de 6\n" + (last.vol && last.min ? "Tiempo en verificaciones: unas " + f1(last.hrs) + " h al mes\n" : "") +
       "\nLo que le falta:\n" + last.gaps.slice(0, 8).map(function (g, i) { return (i + 1) + ". " + g.gap + (g.internal ? "" : " (Argos lo cubre)"); }).join("\n") +
-      "\n\nDiagnóstico orientativo; no es una auditoría ni una certificación.\nArgos Compliance · WhatsApp " + WA;
+      "\n\nDiagnóstico orientativo; no es una auditoría ni una certificación.\nArgos Compliance, C.A., RIF J-50906017-6 · WhatsApp " + WA;
     var btn = $("copy"), done = function () { btn.textContent = "Copiado"; setTimeout(function () { btn.textContent = "Copiar resumen"; }, 1500); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(function () { btn.textContent = "No se pudo copiar"; });
   });

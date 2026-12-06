@@ -44,7 +44,7 @@
   </section>
 
   <div id="pack" hidden>
-    <div class="warn">Argos Compliance, C.A. está en proceso de inscripción. <b>No firme el contrato ni facture</b> hasta tenerla inscrita. Mientras tanto, puede enviar el correo de bienvenida y coordinar la capacitación.</div>
+    <div class="warn">Argos Compliance, C.A., RIF J-50906017-6.</div>
 
     <section class="card" style="margin-top:14px">
       <p class="label">1 · Datos del cliente</p>
@@ -134,7 +134,7 @@
     var plan = p.prod === "plan";
     $("orden").innerHTML = "<h3>Orden de servicio</h3><p class='sub'>" + A.esc(p.num) + " · Borrador. No tiene efectos hasta que la sociedad esté inscrita y las partes la firmen.</p>" +
       "<p><i>Esta orden complementa el contrato de servicio y los Términos y Condiciones. En caso de contradicción, prevalece el contrato.</i></p>" +
-      "<h4>1. Partes</h4><p>1.1 <b>Proveedor:</b> Argos Compliance, C.A., " + pend("RIF, domicilio y número de inscripción en el Registro Mercantil") + ", representada por " + pend("representante legal") + ".</p>" +
+      "<h4>1. Partes</h4><p>1.1 <b>Proveedor:</b> Argos Compliance, C.A., RIF J-50906017-6, con domicilio en el Centro Empresarial El Rosal, oficina PB-3, urbanización El Rosal, municipio Chacao, inscrita en el Registro Mercantil Quinto del Distrito Capital el 25 de noviembre de 2026 bajo el N.º 3, tomo 253-A, representada por su presidente, Rafael José Miranda Guerra.</p>" +
       "<p>1.2 <b>Cliente:</b> " + val("rs", "razón social") + ", identificación " + val("rif", "identificación") + ", domicilio " + val("dom", "domicilio fiscal") + ", representada por " + val("rep", "representante legal") + ".</p>" +
       "<h4>2. Servicios contratados</h4><table><thead><tr><th>Concepto</th><th>Monto (US$, sin IVA)</th><th>Condiciones</th></tr></thead><tbody>" +
       (plan ? "<tr><td>Instalación y puesta en marcha (pago único)</td><td>" + A.instalacionPara(p.c.sec) + "</td><td>" + pend("momento de facturación") + ". Incluye la configuración inicial y 16 horas de capacitación de los usuarios designados.</td></tr>" +

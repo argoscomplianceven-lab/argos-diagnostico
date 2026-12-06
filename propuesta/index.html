@@ -64,7 +64,7 @@
   .sign div { border-top: 1px solid var(--ink); padding-top: 6px; font-size: 12px; }
 
   @media print {
-    @page { size: A4; margin: 16mm 15mm 18mm; @bottom-left { content: "Argos Compliance, C.A. (en constitución) · Propuesta comercial"; font: 8pt Poppins, sans-serif; color: #5D6A79; } @bottom-right { content: "Página " counter(page) " de " counter(pages); font: 8pt Poppins, sans-serif; color: #5D6A79; } }
+    @page { size: A4; margin: 16mm 15mm 18mm; @bottom-left { content: "Argos Compliance, C.A., RIF J-50906017-6 · Propuesta comercial"; font: 8pt Poppins, sans-serif; color: #5D6A79; } @bottom-right { content: "Página " counter(page) " de " counter(pages); font: 8pt Poppins, sans-serif; color: #5D6A79; } }
     @page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
     body { background: #fff; font-size: 10.5pt; }
     .wrap { max-width: none; padding: 0; }
@@ -120,7 +120,7 @@
         <div><span>Atención</span><b id="cv-con"></b></div>
         <div><span>Contacto</span><b id="cv-wa"></b></div>
       </div>
-      <p class="foot">Argos Compliance, C.A. (en constitución) · Documento comercial. No constituye una certificación de cumplimiento ni asesoría legal.</p>
+      <p class="foot">Argos Compliance, C.A., RIF J-50906017-6 · Documento comercial. No constituye una certificación de cumplimiento ni asesoría legal.</p>
     </section>
 
     <section class="hero">
@@ -284,7 +284,7 @@
       <a class="btn ghost" id="to-asesor" target="_blank" rel="noopener">Enviar a mi asesor por WhatsApp</a>
     </div>
 
-    <p class="legal">Esta propuesta no constituye una certificación de cumplimiento ni asesoría legal. Argos entrega evidencia de cada consulta para que el sujeto obligado decida; la decisión y la responsabilidad siguen siendo de la empresa. Argos Compliance, C.A. se encuentra en proceso de inscripción en el Registro Mercantil: la firma del contrato y la facturación se realizan una vez inscrita. Se rige por el contrato de servicio, los Términos y Condiciones de Argos Compliance (versión 2.0) y la ley venezolana.</p>
+    <p class="legal">Esta propuesta no constituye una certificación de cumplimiento ni asesoría legal. Argos entrega evidencia de cada consulta para que el sujeto obligado decida; la decisión y la responsabilidad siguen siendo de la empresa. Argos Compliance, C.A., RIF J-50906017-6. Se rige por el contrato de servicio, los Términos y Condiciones de Argos Compliance (versión 4.0) y la ley venezolana.</p>
   </main>
 </div>
 
@@ -367,7 +367,7 @@
     plan ? "Los pagos no son reembolsables, salvo acuerdo escrito o error imputable a Argos; la instalación tampoco, una vez iniciada." : "Las consultas no son reembolsables una vez emitida la constancia, salvo error imputable a Argos.",
     "Si un pago no se recibe dentro de los 5 días continuos siguientes a su vencimiento, el acceso puede suspenderse hasta su regularización.",
     "Argos avisará cualquier cambio de precio con 15 días continuos de anticipación; no afecta el período ya pagado.",
-    "Vigencia de esta propuesta: hasta el " + A.fecha(vence) + ". La firma del contrato y la facturación se realizan una vez inscrita Argos Compliance, C.A.",
+    "Vigencia de esta propuesta: hasta el " + A.fecha(vence) + ". Argos Compliance, C.A., RIF J-50906017-6.",
     "Controversias: mediación y, de ser necesario, arbitraje en Caracas, conforme a la ley venezolana."
   ];
   $("conds").innerHTML = C.map(function (t, i) { return "<li><b>" + (i + 1) + ".</b><span>" + A.esc(t) + "</span></li>"; }).join("");
